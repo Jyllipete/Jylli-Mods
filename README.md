@@ -47,6 +47,15 @@ Ei enää zip-pakettien etsimistä Discordin viestiketjuista, kansioiden arvailu
 </tr>
 </table>
 
+### Myös nämä
+
+- **Modin voi ottaa pois käytöstä** poistamatta sitä. **Poista käytöstä** palauttaa pelin alkuperäiset tiedostot, ja **Ota käyttöön** tuo modin takaisin ilman uutta latausta.
+- **Setit:** tallenna käytössä olevat modit kokoonpanoksi, esimerkiksi PvP-illaksi, ja vaihda settiä yhdellä painalluksella. Kaiken voi vaihtaa takaisin.
+- **Kirjasto:** näet, mitkä modit ovat käytössä, pois käytöstä tai odottavat päivitystä, ja voit päivittää ne kerralla.
+- **Käynnistä FiveM suoraan sovelluksesta.** Sovellus kertoo ensin, jos jokin asennus on jäänyt kesken tai muuten kannattaa korjata.
+- **Muutto uudelle koneelle:** modit, setit, tallennetut ja grafiikka-asetukset siirtyvät yhdellä tiedostolla. Tiedostossa ei ole tiliä eikä kansiopolkuja.
+- **Kuuntele ja katso listasta:** ääni- ja videomodit voi toistaa suoraan modikortilta.
+
 <br>
 
 <img src=".github/readme/h-how.png" alt="Näin se toimii" width="100%">
@@ -125,7 +134,7 @@ Ei asenneta: GTA V:n yksinpelin (OpenIV) paketteja, FiveM-palvelimen resursseja,
 
 Asennusohjelma ei ole koodiallekirjoitettu, joten Windows saattaa näyttää SmartScreen-ilmoituksen ensimmäisellä kerralla. Valitse **Lisätietoja** ja sitten **Suorita silti**.
 
-Tämän jälkeen sovellus löytää ja asentaa uudet versiot itse: se tarkistaa päivitykset taustalla, lataa ne hiljaa ja näyttää **Käynnistä uudelleen** -painikkeen. Jos et käynnistä, päivitys asennetaan, kun suljet sovelluksen. **Asetukset → Tietoja** -sivulta voi tarkistaa päivitykset käsin.
+Tämän jälkeen sovellus löytää ja asentaa uudet versiot itse: se tarkistaa päivitykset taustalla, lataa ne hiljaa ja näyttää **Käynnistä uudelleen** -painikkeen. Jos et käynnistä, päivitys asennetaan, kun suljet sovelluksen, tai seuraavalla käynnistyksellä, jos Windows sammui ensin. **Asetukset → Tietoja** -sivulta voi tarkistaa päivitykset käsin.
 
 <br>
 
@@ -148,7 +157,13 @@ Sovellus tunnistaa GTA V Enhanced -kansion ja varoittaa siitä ensimmäisessä k
 <details>
 <summary><b>Miten poistan modin?</b></summary>
 <br>
-Avaa <b>Kirjasto</b>, valitse modi (tai monta kerralla) ja paina <b>Poista</b>. Alkuperäiset tiedostot palautetaan varmuuskopioista. Jos jotain tiedostoa on muutettu asennuksen jälkeen, sovellus kysyy ennen kuin koskee siihen.
+Avaa <b>Kirjasto</b>, valitse modi (tai monta kerralla) ja paina <b>Poista</b>. Alkuperäiset tiedostot palautetaan varmuuskopioista. Jos haluat modin pois vain hetkeksi, valitse <b>Poista käytöstä</b>. Jos jotain tiedostoa on muutettu asennuksen jälkeen, sovellus kysyy ennen kuin koskee siihen.
+</details>
+
+<details>
+<summary><b>Miten saan modit uudelle koneelle?</b></summary>
+<br>
+Vanhalla koneella <b>Asetukset → Muutto → Tallenna siirtotiedosto</b> ja uudella <b>Tuo siirtotiedosto</b>. Näet ennen asennusta, mitä tuodaan. Omasta tiedostosta asennetut modit tarvitsevat tiedostonsa uudelleen.
 </details>
 
 <details>
